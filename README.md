@@ -157,8 +157,8 @@ Open the local URL displayed by Vite.
 ### 2. AI Answer with Source References
 ![AI Answer](Answer.png)
 
-### 3. Chat Conversation
-![Chat Conversation](Sources.png)
+### 3. Source
+![Source](Sources.png)
 
 ## Author
 
