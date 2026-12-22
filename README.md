@@ -154,10 +154,10 @@ Open the local URL displayed by Vite.
 ### 1. Home Page
 ![Home Page](Home.png)
 
-### 2. AI Answer with Source References
+### 2. AI Answer 
 ![AI Answer](Answer.png)
 
-### 3. Source
+### 3. Source References
 ![Source](Sources.png)
 
 ## Author
