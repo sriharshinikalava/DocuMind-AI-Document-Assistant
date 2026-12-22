@@ -1,0 +1,28 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# React
+node_modules/
+dist/
+
+# Database and uploaded documents
+data/chroma_db/
+data/uploads/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+data/chroma_db_old
+data/uploads_old
