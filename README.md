@@ -147,6 +147,19 @@ Open the local URL displayed by Vite.
 - Improved retrieval optimization
 - Deployment to cloud platforms
 
+---
+
+## 📸 Application Screenshots
+
+### 1. Home Page
+![Home Page](home.png)
+
+### 2. AI Answer with Source References
+![AI Answer](answer.png)
+
+### 3. Chat Conversation
+![Chat Conversation](Source.png)
+
 ## Author
 
 **Sri Harshini Kalava**
