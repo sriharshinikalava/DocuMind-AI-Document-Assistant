@@ -152,13 +152,13 @@ Open the local URL displayed by Vite.
 ## 📸 Application Screenshots
 
 ### 1. Home Page
-![Home Page](home.png)
+![Home Page](Home.png)
 
 ### 2. AI Answer with Source References
-![AI Answer](answer.png)
+![AI Answer](Answer.png)
 
 ### 3. Chat Conversation
-![Chat Conversation](Source.png)
+![Chat Conversation](Sources.png)
 
 ## Author
 
